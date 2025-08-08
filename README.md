@@ -101,5 +101,5 @@ npm run dev
 ## 🙋 Contact
 
 Developer: Your Name  
-Email: youremail@example.com  
-GitHub: https://github.com/your-username
+Email: connectwithahmadshah@gmail.com 
+GitHub: https://github.com/devbyahmad
